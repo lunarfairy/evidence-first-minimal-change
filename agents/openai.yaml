@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence-First Minimal Change"
+  short_description: "Make verified, minimal code changes."
+  default_prompt: "Use $evidence-first-minimal-change to implement the smallest verified code change."
